@@ -1,0 +1,46 @@
+[
+  {
+    "id": "gift",
+    "name": "孝心旅行",
+    "slogan": "把一段旅行送给爸妈",
+    "scenes": [
+      "结婚纪念日"
+    ],
+    "includes": [
+      "往返大交通",
+      "适老酒店"
+    ],
+    "startingPrice": 3999,
+    "aiServiceFee": 199,
+    "aiCapabilities": [
+      {
+        "name": "方言问答",
+        "description": "用家乡话问，用家乡话答"
+      }
+    ]
+  },
+  {
+    "id": "visit",
+    "name": "探亲出行",
+    "slogan": "爸妈来看你，路上有 AI 陪",
+    "scenes": [
+      "去子女所在城市"
+    ],
+    "includes": [
+      "往返大交通",
+      "家人接站"
+    ],
+    "optionalAddons": [
+      "酒店",
+      "游玩安排"
+    ],
+    "startingPrice": 1999,
+    "aiServiceFee": 99,
+    "aiCapabilities": [
+      {
+        "name": "乘车当天陪行",
+        "description": "一步步带着进站上车"
+      }
+    ]
+  }
+]

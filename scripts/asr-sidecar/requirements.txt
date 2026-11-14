@@ -1,0 +1,5 @@
+# 语音识别小服务的依赖（Python 3.11）。三个包在 PyPI 上都有 manylinux2014（glibc 2.17）x86_64 的 wheel，CentOS 7 可用。
+# 安装：/opt/xx-python/bin/python3 -m pip install --only-binary=:all: -r scripts/asr-sidecar/requirements.txt
+sherpa-onnx==1.12.40
+sherpa-onnx-core==1.12.40
+numpy==1.26.4

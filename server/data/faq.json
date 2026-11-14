@@ -1,0 +1,25 @@
+[
+  {
+    "id": "faq-weather",
+    "label": "北京冻唔冻？",
+    "question": "北京冷不冷？",
+    "answerKey": "weather",
+    "order": 2
+  },
+  {
+    "id": "faq-leave",
+    "label": "我哋几点出门？",
+    "question": "我们几点出门？",
+    "answerKey": "leaveTime",
+    "when": "travelDay",
+    "order": 1
+  },
+  {
+    "id": "faq-today",
+    "label": "今日去边度？",
+    "question": "今天去哪里？",
+    "answerKey": "today",
+    "when": "tourDay",
+    "order": 1
+  }
+]

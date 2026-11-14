@@ -1,0 +1,112 @@
+/* finesse · A + green · H5: 暖光陪伴。24px 正文、32px 重点、64px 触控，轻边界与清晰层级。 */
+.elder-app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  background: var(--e-bg);
+  color: var(--e-text);
+  --e-shadow: 0 8px 26px rgb(64 44 87 / 5%);
+}
+.e-screen {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: max(24px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom));
+}
+.e-screen-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+  padding: 4px;
+  margin: -4px;
+}
+.e-screen-body > * { flex-shrink: 0; }
+.e-screen-body > :first-child { margin-top: auto; }
+.e-screen-body > :last-child { margin-bottom: auto; }
+.e-screen-actions { flex: none; display: flex; flex-direction: column; gap: 12px; }
+.e-brand { flex: none; display: flex; align-items: center; gap: 9px; min-height: 40px; color: var(--e-primary); }
+.e-brand-mark { width: 28px; height: 28px; flex: none; }
+.e-brand-name { font-size: 24px; font-weight: 750; letter-spacing: .04em; }
+.e-brand-note { margin-left: auto; color: var(--e-green); font-size: 20px; font-weight: 600; }
+.e-hero { color: var(--e-text); font-size: 34px; font-weight: 720; line-height: 1.38; letter-spacing: -.03em; text-align: center; }
+.e-hero-xl { font-size: 36px; line-height: 1.4; }
+.e-sub { color: var(--e-text-2); font-size: 24px; line-height: 1.5; text-align: center; }
+.e-heading { color: var(--e-green); font-size: 24px; font-weight: 650; }
+.e-hero-icon { width: 80px; height: 80px; margin: 0 auto; color: var(--e-primary); }
+.e-muted-icon { color: var(--e-primary); }
+.e-icon { flex: none; width: 1.1em; height: 1.1em; }
+.e-scene {
+  position: relative; flex: none; display: grid; place-items: center;
+  width: 188px; height: 188px; margin: 0 auto 12px;
+  border: 1px solid var(--e-border); border-radius: 50%;
+}
+.e-scene::before { content: ''; position: absolute; inset: 16px; border-radius: 50%; background: var(--e-primary-light); }
+.e-scene::after { content: ''; position: absolute; width: 27px; height: 42px; left: 5px; bottom: 4px; border-radius: 24px 2px 24px 2px; background: var(--e-green); transform: rotate(-28deg); }
+.e-scene .e-hero-icon { position: relative; z-index: 1; }
+.e-scene-spark { position: absolute; width: 44px; height: 44px; top: -5px; right: 0; color: var(--e-yellow); transform: rotate(12deg); }
+.e-waiting .e-screen-body { gap: 24px; }
+.e-waiting .e-hero { font-size: 32px; text-align: left; }
+.e-waiting .e-sub { text-align: left; }
+.e-waiting .e-btn-sound { background: var(--e-green-light); color: var(--e-green); border-color: transparent; }
+.e-received-card {
+  display: flex; flex-direction: column; justify-content: center; gap: 24px;
+  padding: 28px 20px; border: 1px solid var(--e-border); border-radius: 28px;
+  background: var(--e-primary-light); box-shadow: var(--e-shadow);
+}
+.e-received-card .e-scene { border-color: #d8cde8; }
+.e-received-card .e-scene::before { background: var(--e-card); }
+.e-eyebrow { font-size: 24px; font-weight: 650; color: var(--e-green); text-align: center; }
+.e-ring { color: var(--e-primary); animation: e-ring 1.8s ease-in-out infinite; }
+@keyframes e-ring { 0%,100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+.e-speech { display: flex; flex-direction: column; gap: 16px; color: var(--e-text); font-weight: 650; }
+.e-opening-message .e-speech { font-size: 30px; line-height: 1.5; }
+.e-opening-overview .e-speech { font-size: 26px; line-height: 1.5; }
+.e-opening .e-heading { padding-bottom: 16px; border-bottom: 1px solid var(--e-border); }
+.e-opening-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.e-opening-controls .e-btn { min-height: 72px; padding-inline: 8px; }
+.e-opening-controls .e-btn-playback { background: var(--e-green-light); color: var(--e-green); border-color: transparent; }
+.e-opening-message .e-speech { padding: 24px 20px; border-radius: 26px 26px 26px 6px; background: var(--e-primary-light); }
+.e-consent .e-hero-icon { color: var(--e-green); }
+.e-consent .e-hero { font-size: 32px; }
+.e-speaking { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 34px; font-size: 24px; color: var(--e-green); }
+.e-speaking:empty { display: none; }
+.e-error { padding: 12px; border-radius: 16px; background: #fff0ee; font-size: 24px; font-weight: 650; line-height: 1.4; text-align: center; color: var(--e-alert); }
+.e-btn {
+  flex-shrink: 0; display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; min-height: 64px; padding: 12px 16px; border: 1px solid transparent; border-radius: 20px;
+  font-size: 24px; font-weight: 650; line-height: 1.25;
+  transition: transform .1s ease, background-color .1s ease; user-select: none; -webkit-user-select: none;
+}
+.e-btn:active { transform: scale(.98); }
+.e-btn-primary { min-height: 80px; font-size: 28px; background: var(--e-primary); color: var(--e-on-primary); }
+.e-btn-primary:active { background: #403064; }
+.e-btn-secondary { background: var(--e-card); color: var(--e-text); border-color: var(--e-border); box-shadow: var(--e-shadow); }
+.e-btn-secondary:active { background: var(--e-primary-light); }
+.e-choices { display: flex; flex-direction: column; gap: 12px; }
+.e-btn-choice { min-height: 76px; font-size: 28px; }
+.e-btn-yes { background: var(--e-green); color: #fff; }
+.e-btn-yes:active { background: #184431; }
+.e-btn-no { border-color: var(--e-border); color: var(--e-text); background: var(--e-card); }
+.e-btn-no:active { background: var(--e-primary-light); }
+.e-btn[aria-disabled='true'] { cursor: progress; }
+.e-btn.is-pending { outline: 3px solid var(--e-yellow); outline-offset: 3px; }
+.e-call .e-hero-icon { box-sizing: content-box; padding: 40px; border-radius: 50%; background: var(--e-green-light); color: var(--e-green); }
+@media (max-height: 700px) {
+  .e-screen { padding-top: max(16px, env(safe-area-inset-top)); padding-bottom: max(16px, env(safe-area-inset-bottom)); gap: 12px; }
+  .e-screen-body { gap: 16px; }
+  .e-scene { width: 132px; height: 132px; margin-bottom: 0; }
+  .e-scene .e-hero-icon { width: 64px; height: 64px; }
+  .e-received-card { padding: 20px 16px; gap: 16px; }
+  .e-hero-xl { font-size: 32px; }
+  .e-consent .e-hero-icon { width: 56px; height: 56px; }
+  .e-btn-primary,.e-btn-choice { min-height: 72px; }
+  .e-call .e-hero-icon { padding: 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) { .e-ring { animation: none; } }

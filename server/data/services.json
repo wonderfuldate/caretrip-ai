@@ -1,0 +1,54 @@
+[
+  {
+    "id": "gzs-guide",
+    "stationId": "gz-south",
+    "type": "guide",
+    "name": "重点旅客进站引导",
+    "meetPoint": "东进站口重点旅客服务台",
+    "price": 0,
+    "bookAheadHours": 12,
+    "bookingChannel": "12306 App 重点旅客预约",
+    "description": "工作人员陪同进站、检票、上车"
+  },
+  {
+    "id": "bjw-car",
+    "stationId": "bj-west",
+    "type": "car",
+    "name": "北京西站接站专车",
+    "meetPoint": "北出站口",
+    "price": 300,
+    "bookAheadHours": 24,
+    "bookingChannel": "同程用车",
+    "description": "司机举牌接站，送到酒店",
+    "car": {
+      "vehicle": "别克 GL8 商务车",
+      "seats": 6,
+      "driverTitle": "张师傅",
+      "driverPhone": "13900000001",
+      "plate": "京A·D2X58",
+      "pickupPoint": "北出站口 P2 停车场"
+    }
+  },
+  {
+    "id": "pkx-wheelchair",
+    "stationId": "pkx",
+    "type": "wheelchair",
+    "name": "机场轮椅服务",
+    "meetPoint": "值机柜台",
+    "price": 0,
+    "bookAheadHours": 48,
+    "bookingChannel": "航司客服",
+    "description": "从值机到登机口全程轮椅"
+  },
+  {
+    "id": "pkx-priority",
+    "stationId": "pkx",
+    "type": "priority",
+    "name": "爱心通道",
+    "meetPoint": "安检区 1 号通道",
+    "price": 0,
+    "bookAheadHours": 0,
+    "bookingChannel": "现场出示身份证",
+    "description": "老人优先安检"
+  }
+]

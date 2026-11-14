@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rail-gate",
+    "scene": "rail",
+    "label": "找检票口",
+    "template": "您好，我们只会讲{dialectName}。请问 {trainNo} 在哪里检票？谢谢！"
+  },
+  {
+    "id": "any-toilet",
+    "scene": "any",
+    "label": "找卫生间",
+    "template": "您好，我们只会讲{dialectName}。请问卫生间在哪里？谢谢！"
+  },
+  {
+    "id": "airport-gate",
+    "scene": "airport",
+    "label": "找登机口",
+    "template": "您好，请问 {flightNo} 在哪个登机口？谢谢！"
+  }
+]

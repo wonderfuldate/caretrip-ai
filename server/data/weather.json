@@ -1,0 +1,20 @@
+[
+  {
+    "city": "北京",
+    "date": "2026-10-28",
+    "weather": "晴",
+    "tempHigh": 16,
+    "tempLow": 5,
+    "wind": "北风 3 级",
+    "clothing": "毛衣加外套"
+  },
+  {
+    "city": "广州",
+    "date": "2026-10-28",
+    "weather": "多云",
+    "tempHigh": 28,
+    "tempLow": 21,
+    "wind": "微风",
+    "clothing": "短袖"
+  }
+]

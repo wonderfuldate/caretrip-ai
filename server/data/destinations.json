@@ -1,0 +1,58 @@
+[
+  {
+    "id": "beijing",
+    "city": "北京",
+    "summary": "看天安门、逛故宫",
+    "elderReasons": [
+      "长辈心心念念的地方"
+    ],
+    "bestSeasons": "秋季 9～10 月",
+    "suggestedDays": 5,
+    "featuredAttractionIds": [
+      "bj-palace-museum"
+    ],
+    "railStationIds": [
+      "bj-west"
+    ],
+    "airportIds": [
+      "pkx",
+      "pek"
+    ],
+    "hotelAreas": [
+      {
+        "id": "bj-qianmen",
+        "name": "前门·天安门",
+        "description": "离天安门近"
+      },
+      {
+        "id": "bj-xizhimen",
+        "name": "西直门",
+        "description": "离北京西站近"
+      }
+    ],
+    "elderScore": 90,
+    "elderScoreReason": "景点集中"
+  },
+  {
+    "id": "hangzhou",
+    "city": "杭州",
+    "summary": "西湖边慢慢走",
+    "elderReasons": [
+      "平路多"
+    ],
+    "bestSeasons": "春秋",
+    "suggestedDays": 4,
+    "railStationIds": [
+      "hz-east"
+    ],
+    "hotelAreas": [
+      {
+        "id": "hz-westlake",
+        "name": "西湖",
+        "description": "湖边安静"
+      }
+    ],
+    "elderScore": 80,
+    "elderScoreReason": "节奏慢"
+  }
+]

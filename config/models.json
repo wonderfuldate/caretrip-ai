@@ -1,0 +1,16 @@
+{
+  "features": {
+    "planner": { "model": "gpt-6.1-sol", "api": "responses", "stream": true, "reasoningEffort": "low", "timeoutMs": 90000 },
+    "dialect": { "model": "gpt-6.1-sol", "api": "responses", "reasoningEffort": "low" },
+    "elderQa": { "model": "gpt-6.1-sol", "api": "responses", "reasoningEffort": "low" },
+    "helpCard": { "model": "gpt-6.1-sol", "api": "responses", "reasoningEffort": "low" },
+    "vision": { "model": "gpt-6.1-sol", "api": "responses", "reasoningEffort": "low" },
+    "asr": { "provider": "sensevoice", "model": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8" },
+    "tts": {
+      "provider": "edge",
+      "voices": { "yue": "zh-HK-HiuGaaiNeural", "cmn": "zh-CN-XiaoxiaoNeural" },
+      "rate": "-20%"
+    },
+    "image": { "model": "gpt-image-2", "api": "images" }
+  }
+}

@@ -1,0 +1,178 @@
+/* 回忆短片播放器（MemoryPlayer.tsx，任务 13.2）：整屏层，以手机画框为准；长辈端在整屏提醒（z-index 100）之下 */
+.mp-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  background: #111;
+  color: #fff;
+}
+
+.mp-stage {
+  position: absolute;
+  inset: 0;
+}
+
+.mp-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: var(--mp-from);
+  transition: opacity var(--mp-fade, 700ms) ease;
+}
+
+.mp-photo.mp-active {
+  opacity: 1;
+  animation: mp-kenburns var(--mp-dur, 6000ms) linear forwards;
+}
+
+.mp-paused .mp-photo.mp-active {
+  animation-play-state: paused;
+}
+
+@keyframes mp-kenburns {
+  from {
+    transform: var(--mp-from);
+  }
+  to {
+    transform: var(--mp-to);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mp-photo.mp-active {
+    animation: none;
+    transform: none;
+  }
+}
+
+.mp-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45) 0, rgba(0, 0, 0, 0) 22%, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.78) 100%);
+  pointer-events: none;
+}
+
+.mp-title {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 14px);
+  left: 16px;
+  right: 16px;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  opacity: 0.9;
+}
+
+.mp-bottom {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 16px calc(env(safe-area-inset-bottom, 0px) + 18px);
+}
+
+.mp-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.mp-tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+}
+
+.mp-text {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.mp-elder .mp-tag {
+  font-size: 20px;
+}
+
+.mp-elder .mp-text {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.mp-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.mp-dot {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.mp-dot-done,
+.mp-dot-on {
+  background: #fff;
+}
+
+.mp-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.mp-btn {
+  flex: 1;
+  min-height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mp-btn-primary {
+  border-color: #fff;
+  background: #fff;
+  color: #111;
+  font-weight: 600;
+}
+
+.mp-actions-elder {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mp-big {
+  min-height: 64px;
+  border: 2px solid #fff;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 26px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mp-big-primary {
+  background: #fff;
+  color: #111;
+}
+
+.mp-btn:focus-visible,
+.mp-big:focus-visible {
+  outline: 3px solid #ffd666;
+  outline-offset: 2px;
+}

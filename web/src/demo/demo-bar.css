@@ -1,0 +1,470 @@
+/* 演示控制条（给演示操作员用，小字、紧凑）。所有样式限定在 .demo-bar 下，不影响两端页面。 */
+
+.demo-bar {
+  --db-text: #1f2329;
+  --db-text-2: #4e5969;
+  --db-border: #c9cdd4;
+  --db-bg: rgba(255, 255, 255, 0.97);
+  --db-primary: #165dff;
+  --db-danger: #cb2634;
+  --db-ok: #00873c;
+  --db-warn: #a35200;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--db-text);
+}
+
+/* ---------- 收起时的小按钮 ---------- */
+.demo-bar .demo-bar-toggle {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2147483000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(29, 33, 41, 0.72);
+  color: #fff;
+  font-size: 11px;
+  line-height: 1.1;
+  opacity: 0.45;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.15s;
+}
+
+.demo-bar .demo-bar-toggle > span[aria-hidden='true'] {
+  font-size: 14px;
+}
+
+.demo-bar .demo-bar-toggle:hover,
+.demo-bar .demo-bar-toggle:focus-visible,
+.demo-bar .demo-bar-toggle[aria-expanded='true'] {
+  opacity: 1;
+}
+
+/* ---------- 面板 ---------- */
+.demo-bar .demo-bar-panel {
+  position: fixed;
+  right: 12px;
+  bottom: 60px;
+  z-index: 2147483001;
+  display: flex;
+  flex-direction: column;
+  /* 宽屏时放在手机画框右侧，尽量不盖住画框 */
+  width: clamp(280px, calc((100vw - var(--frame-w, 375px)) / 2 - 40px), 380px);
+  max-height: calc(100vh - 76px);
+  max-height: calc(100dvh - 76px);
+  background: var(--db-bg);
+  border: 1px solid var(--db-border);
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+/* 窄屏（手机）：底部抽屉 */
+@media (max-width: 500px) {
+  .demo-bar .demo-bar-panel {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    max-height: 70vh;
+    max-height: 70dvh;
+    border-radius: 12px 12px 0 0;
+    border-bottom: none;
+  }
+}
+
+.demo-bar .db-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--db-border);
+  background: #f2f3f5;
+}
+
+.demo-bar .db-title {
+  font-weight: 600;
+  flex: 1;
+}
+
+.demo-bar .db-dot {
+  color: var(--db-text-2);
+}
+
+.demo-bar .db-dot::before {
+  content: '●';
+  margin-right: 3px;
+  color: var(--db-warn);
+}
+
+.demo-bar .db-dot-on::before {
+  color: var(--db-ok);
+}
+
+.demo-bar .db-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 10px 10px;
+}
+
+.demo-bar .db-toast-slot:empty {
+  display: none;
+}
+
+.demo-bar .db-toast {
+  margin: 0;
+  padding: 5px 10px;
+  border-bottom: 1px solid var(--db-border);
+  word-break: break-all;
+}
+
+.demo-bar .db-toast-ok {
+  background: #e8f7ee;
+  color: #00602b;
+}
+
+.demo-bar .db-toast-info {
+  background: #fff4e5;
+  color: #7a3e00;
+}
+
+.demo-bar .db-toast-error {
+  background: #fdecee;
+  color: #a1151f;
+}
+
+/* ---------- 小节 ---------- */
+.demo-bar .db-section {
+  border-bottom: 1px solid #e5e6eb;
+}
+
+.demo-bar .db-section:last-child {
+  border-bottom: none;
+}
+
+.demo-bar .db-section > summary {
+  padding: 7px 0;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+.demo-bar .db-section-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 8px;
+}
+
+.demo-bar .db-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.demo-bar .db-label {
+  color: var(--db-text-2);
+}
+
+.demo-bar .db-hint {
+  color: var(--db-text-2);
+}
+
+.demo-bar .db-hint-warn {
+  color: var(--db-warn);
+}
+
+.demo-bar .db-hint-error {
+  color: var(--db-danger);
+}
+
+.demo-bar .db-muted {
+  color: var(--db-text-2);
+}
+
+.demo-bar .db-badge {
+  display: inline-block;
+  padding: 0 5px;
+  border-radius: 3px;
+  background: #e5e6eb;
+  color: var(--db-text);
+  font-size: 11px;
+}
+
+.demo-bar .db-badge-info {
+  background: #e8f0ff;
+  color: #0e42b3;
+}
+
+.demo-bar .db-badge-warn {
+  background: #fff4e5;
+  color: var(--db-warn);
+}
+
+.demo-bar .db-badge-error {
+  background: #fdecee;
+  color: #a1151f;
+}
+
+/* ---------- 控件 ---------- */
+.demo-bar button,
+.demo-bar select,
+.demo-bar input {
+  font-size: 12px;
+  line-height: 1.3;
+  min-height: 26px;
+}
+
+.demo-bar .db-section button,
+.demo-bar .db-close {
+  padding: 3px 8px;
+  border: 1px solid var(--db-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--db-text);
+}
+
+.demo-bar .db-section button:hover:not(:disabled),
+.demo-bar .db-close:hover {
+  border-color: var(--db-primary);
+  color: var(--db-primary);
+}
+
+.demo-bar .db-section button:disabled {
+  opacity: 0.45;
+}
+
+.demo-bar .db-section button[aria-pressed='true'] {
+  background: var(--db-primary);
+  border-color: var(--db-primary);
+  color: #fff;
+}
+
+.demo-bar .db-section button.db-primary {
+  background: var(--db-primary);
+  border-color: var(--db-primary);
+  color: #fff;
+}
+
+.demo-bar .db-section button.db-danger {
+  border-color: var(--db-danger);
+  color: var(--db-danger);
+}
+
+.demo-bar .db-section button.db-danger-solid {
+  background: var(--db-danger);
+  border-color: var(--db-danger);
+  color: #fff;
+}
+
+.demo-bar .db-section button.db-link {
+  min-height: 0;
+  padding: 0 2px;
+  border: none;
+  background: none;
+  color: var(--db-primary);
+  text-decoration: underline;
+}
+
+.demo-bar select,
+.demo-bar input {
+  padding: 2px 4px;
+  border: 1px solid var(--db-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--db-text);
+  max-width: 100%;
+}
+
+.demo-bar input[type='number'] {
+  width: 64px;
+}
+
+.demo-bar input[aria-invalid='true'] {
+  border-color: var(--db-danger);
+}
+
+.demo-bar .db-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--db-text-2);
+}
+
+.demo-bar .db-field select {
+  width: 100%;
+}
+
+.demo-bar .db-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ---------- 时钟 ---------- */
+.demo-bar .db-clock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.demo-bar .db-clock-time {
+  font-family: var(--font-num);
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.demo-bar .db-presets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.demo-bar .db-presets button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  text-align: left;
+}
+
+.demo-bar .db-presets button.db-past {
+  background: #f7f8fa;
+}
+
+/* ---------- 拍照问路的预置照片：小缩略图 + 标题 ---------- */
+.demo-bar .db-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.demo-bar .db-photos button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 3px;
+  text-align: left;
+}
+
+.demo-bar .db-photos img {
+  display: block;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 3px;
+  background: #f2f3f5;
+}
+
+/* ---------- 陪行步骤 ---------- */
+.demo-bar .db-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.demo-bar .db-section button.db-step {
+  padding: 3px 4px;
+  text-align: left;
+}
+
+.demo-bar .db-section button.db-step-done {
+  background: #f2f3f5;
+  color: var(--db-text-2);
+}
+
+.demo-bar .db-section button.db-step-current {
+  border-color: var(--db-primary);
+  border-width: 2px;
+  font-weight: 600;
+}
+
+/* ---------- 模型 ---------- */
+.demo-bar .db-models {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.demo-bar .db-model {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.demo-bar .db-model select,
+.demo-bar .db-model input[type='text'] {
+  flex: 1;
+  width: 100%;
+}
+
+.demo-bar .db-model-head {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.demo-bar .db-model-name {
+  font-weight: 600;
+}
+
+.demo-bar .db-model-bad select,
+.demo-bar .db-model-bad input {
+  border-color: var(--db-danger);
+  color: #a1151f;
+}
+
+/* ---------- 调用记录 ---------- */
+.demo-bar .db-calls {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11px;
+}
+
+.demo-bar .db-calls li {
+  padding: 2px 0;
+  border-bottom: 1px dashed #e5e6eb;
+}
+
+.demo-bar .db-call-main {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.demo-bar .db-call-model {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.demo-bar .db-call-error {
+  color: #a1151f;
+  padding-left: 14px;
+  word-break: break-all;
+}
+
+.demo-bar .db-ok {
+  color: var(--db-ok);
+  font-weight: 700;
+}
+
+.demo-bar .db-bad {
+  color: var(--db-danger);
+  font-weight: 700;
+}

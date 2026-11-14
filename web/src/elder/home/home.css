@@ -1,0 +1,80 @@
+/* finesse · component=elder-home · A=warm-purple-sage · B=large-readable-sans · C=current-task · D=press-feedback · E=companion */
+/* A + green · H5 首页。一个当前任务，紫色信息卡、杏黄播报、绿色安心状态。尺寸同步 logic.ts。 */
+.e-home { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
+.e-home > * { flex-shrink: 0; }
+.e-home-card { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 16px; padding: 20px 18px; border-radius: 28px; background: var(--e-primary); color: #fff; overflow-y: auto; }
+.e-home-card > * { flex-shrink: 0; }
+.e-home-card-head { display: flex; align-items: flex-start; gap: 12px; }
+.e-home-card-heading { flex: 1; min-width: 0; }
+.e-home-step { margin-bottom: 6px; color: #fff; font-size: 24px; line-height: 1.25; }
+.e-home-focus { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding-bottom: 2px; }
+.e-home-focus strong { color: #fff; font-family: var(--font-num); font-size: 64px; font-weight: 700; line-height: 1.05; letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
+.e-home-focus span { font-size: 24px; }
+.e-home-focus[data-compact='true'] strong { font-size: 36px; letter-spacing: 0; line-height: 1.3; }
+.e-home-card-title { flex: 1; min-width: 0; padding-top: 4px; font-size: 32px; font-weight: 700; line-height: 1.3; letter-spacing: -.03em; color: #fff; }
+.e-home-days { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 72px; min-height: 72px; padding: 4px 8px; border-radius: 16px; background: var(--e-primary-light); color: var(--e-text); font-size: 24px; font-weight: 650; line-height: 1.15; transition: transform .1s ease,background-color .1s ease; }
+.e-home-days:active { transform: scale(.97); background: #e0d5ee; }
+.e-home-line { font-size: 26px; font-weight: 550; line-height: 1.4; color: #fff; }
+.e-home-notice { display: flex; align-items: flex-start; gap: 8px; padding: 10px 12px; border-radius: 16px; background: #fff0bf; color: var(--e-text); font-size: 24px; font-weight: 600; line-height: 1.4; }
+.e-home-notice .e-icon { margin-top: .2em; }
+.e-home-info { display: grid; grid-template-columns: max-content minmax(0,1fr); align-items: baseline; column-gap: 12px; row-gap: 6px; margin: 0; }
+.e-home-info-row { display: contents; }
+.e-home-info dt { color: #fff; font-size: 24px; }
+.e-home-info dd { min-width: 0; margin: 0; font-size: 32px; font-weight: 700; line-height: 1.3; color: #fff; word-break: keep-all; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.e-home-card-foot { margin-top: auto; padding-top: 4px; }
+.e-home-reassurance { margin-top: auto; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 12px 14px; border-radius: 18px; background: var(--e-green-light); color: var(--e-green); font-size: 24px; line-height: 1.3; }
+.e-home-card-foot .e-btn { min-height: 64px; border-color: transparent; border-radius: 18px; background: var(--e-yellow); color: var(--e-text); box-shadow: none; }
+.e-home-card-foot .e-btn:active { background: #ebc458; }
+.e-btn.e-home-confirm { min-height: 76px; background: var(--e-green); font-size: 26px; }
+.e-btn.e-home-confirm:active { background: #184431; }
+.e-home-msg { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 76px; padding: 12px; border-radius: 20px; background: var(--e-green-light); color: var(--e-green); font-size: 24px; font-weight: 650; line-height: 1.3; text-align: center; }
+.e-home-talk { --e-talk-bg: var(--e-primary-light); --e-talk-fg: var(--e-text); --e-talk-border: transparent; --e-talk-h: 80px; --e-talk-font: 24px; }
+.e-home-talk[data-emphasis='low'] { margin-top: auto; }
+.e-home-talk[data-emphasis='low'] { --e-talk-bg: var(--e-card); --e-talk-border: var(--e-border); --e-talk-h: 64px; }
+.e-talk-btn { min-height: var(--e-talk-h,80px); padding: 12px; border: 1px solid var(--e-talk-border,transparent); background: var(--e-talk-bg,var(--e-primary-light)); color: var(--e-talk-fg,var(--e-text)); font-size: var(--e-talk-font,24px); -webkit-touch-callout: none; }
+.e-talk-btn.is-holding,.e-talk-btn:active { background: #e0d5ee; color: var(--e-text); }
+.e-home-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.e-btn.e-home-help,.e-btn.e-home-call { min-height: 72px; gap: 6px; padding: 8px; font-size: 24px; }
+.e-btn.e-home-help { background: var(--e-card); border-color: var(--e-border); color: var(--e-text); }
+.e-btn.e-home-call { background: var(--e-green-light); color: var(--e-green); }
+.e-btn.e-home-help:active { background: var(--e-primary-light); }
+.e-btn.e-home-call:active { background: #d2e7d9; }
+.e-days { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px; padding: max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom)); background: var(--e-bg); }
+.e-days-card { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 20px; padding: 22px 18px; border: 1px solid var(--e-border); border-radius: 26px; background: var(--e-card); box-shadow: var(--e-shadow); overflow-y: auto; }
+.e-days-count { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: var(--e-green); font-size: 24px; }
+.e-days-today { padding: 2px 10px; border-radius: 9px; color: var(--e-green); background: var(--e-green-light); font-weight: 650; }
+.e-days-title { font-size: 32px; font-weight: 700; line-height: 1.35; color: var(--e-primary); }
+.e-days-text { display: flex; flex-direction: column; gap: 16px; font-size: 24px; line-height: 1.5; color: var(--e-text); }
+.e-btn.e-days-listen { min-height: 76px; font-size: 28px; }
+.e-days-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.e-days-nav .e-btn { padding: 8px; gap: 6px; }
+.e-days-nav .e-btn:disabled { color: var(--e-text-2); background: #efede8; box-shadow: none; }
+.e-btn.e-call-hangup { min-height: 80px; font-size: 28px; background: var(--e-alert); color: var(--e-on-alert); }
+.e-btn.e-call-hangup:active { background: #7d0513; }
+@media (max-height: 700px) {
+  .e-home,.e-days { padding-top: max(12px,env(safe-area-inset-top)); padding-bottom: max(12px,env(safe-area-inset-bottom)); }
+  .e-home .e-brand { min-height: 32px; }
+  .e-home-card { padding: 14px 16px; border-radius: 24px; }
+  .e-home-talk { --e-talk-h: 64px; }
+  .e-btn.e-home-help,.e-btn.e-home-call,.e-btn.e-home-confirm { min-height: 64px; }
+}
+/* 很短的屏幕把空间留给当前任务和播报，辅助品牌与安心提示可省去。 */
+@media (max-height: 620px) {
+  .e-home .e-brand,.e-home-reassurance { display: none; }
+  .e-home-card { flex: 1 1 auto; }
+  .e-home-focus strong { font-size: 52px; }
+  .e-home-focus[data-compact='true'] strong { font-size: 32px; }
+}
+@media (max-width: 350px) {
+  .e-home-row .e-icon { display: none; }
+  .e-btn.e-home-help,.e-btn.e-home-call { white-space: nowrap; padding-inline: 8px; }
+}
+/* 小屏确认步骤仍需同时看见当前任务、播报与确认操作。 */
+@media (max-height: 620px) {
+  .e-home:has(.e-home-confirm, .e-home-msg) .e-home-card { padding-block: 12px; gap: 10px; }
+  .e-home:has(.e-home-confirm, .e-home-msg) .e-home-days { min-height: 64px; min-width: 64px; }
+  .e-home:has(.e-home-confirm, .e-home-msg) .e-home-focus strong { font-size: 40px; }
+  .e-home:has(.e-home-confirm, .e-home-msg) .e-home-focus[data-compact='true'] strong { font-size: 32px; }
+}
+
+@media (max-height: 620px) { .e-home-msg { min-height: 64px; } }

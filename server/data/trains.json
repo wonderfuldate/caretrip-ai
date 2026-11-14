@@ -1,0 +1,225 @@
+[
+  {
+    "id": "G80",
+    "trainModel": "复兴号 CR400AF",
+    "fromStationId": "gz-south",
+    "toStationId": "bj-west",
+    "departTime": "10:00",
+    "arriveTime": "17:38",
+    "durationMin": 458,
+    "stops": {
+      "count": 3,
+      "major": [
+        "长沙南",
+        "武汉",
+        "郑州东"
+      ]
+    },
+    "seatClasses": [
+      {
+        "code": "second",
+        "name": "二等座",
+        "price": 862,
+        "layout": "3+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": true
+      },
+      {
+        "code": "first",
+        "name": "一等座",
+        "price": 1380,
+        "layout": "2+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": true
+      }
+    ],
+    "hasDiningCar": true,
+    "elderScore": 90,
+    "elderScoreReason": "上午发车，傍晚前到达"
+  },
+  {
+    "id": "G334",
+    "trainModel": "复兴号 CR400AF",
+    "fromStationId": "gz-south",
+    "toStationId": "bj-west",
+    "departTime": "09:12",
+    "arriveTime": "17:10",
+    "durationMin": 478,
+    "stops": {
+      "count": 3,
+      "major": [
+        "长沙南",
+        "武汉",
+        "郑州东"
+      ]
+    },
+    "seatClasses": [
+      {
+        "code": "second",
+        "name": "二等座",
+        "price": 862,
+        "layout": "3+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": true
+      },
+      {
+        "code": "first",
+        "name": "一等座",
+        "price": 1380,
+        "layout": "2+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": true
+      }
+    ],
+    "hasDiningCar": true,
+    "elderScore": 90,
+    "elderScoreReason": "上午发车，傍晚前到达",
+    "runDays": [
+      3,
+      5
+    ]
+  },
+  {
+    "id": "G66",
+    "trainModel": "复兴号 CR400AF",
+    "fromStationId": "gz-south",
+    "toStationId": "bj-west",
+    "departTime": "07:46",
+    "arriveTime": "16:03",
+    "durationMin": 497,
+    "stops": {
+      "count": 3,
+      "major": [
+        "长沙南",
+        "武汉",
+        "郑州东"
+      ]
+    },
+    "seatClasses": [
+      {
+        "code": "second",
+        "name": "二等座",
+        "price": 900,
+        "layout": "3+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": true
+      }
+    ],
+    "hasDiningCar": true,
+    "elderScore": 70,
+    "elderScoreReason": "上午发车，傍晚前到达"
+  },
+  {
+    "id": "D910",
+    "trainModel": "复兴号 CR400AF",
+    "fromStationId": "gz-south",
+    "toStationId": "bj-west",
+    "departTime": "19:00",
+    "arriveTime": "07:00",
+    "durationMin": 720,
+    "stops": {
+      "count": 3,
+      "major": [
+        "长沙南",
+        "武汉",
+        "郑州东"
+      ]
+    },
+    "seatClasses": [
+      {
+        "code": "second",
+        "name": "二等座",
+        "price": 800,
+        "layout": "3+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": false
+      },
+      {
+        "code": "first",
+        "name": "一等座",
+        "price": 1200,
+        "layout": "2+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": true
+      }
+    ],
+    "hasDiningCar": true,
+    "elderScore": 50,
+    "elderScoreReason": "上午发车，傍晚前到达",
+    "arriveDayOffset": 1
+  },
+  {
+    "id": "G79",
+    "trainModel": "复兴号 CR400AF",
+    "fromStationId": "bj-west",
+    "toStationId": "gz-south",
+    "departTime": "10:00",
+    "arriveTime": "17:47",
+    "durationMin": 467,
+    "stops": {
+      "count": 3,
+      "major": [
+        "长沙南",
+        "武汉",
+        "郑州东"
+      ]
+    },
+    "seatClasses": [
+      {
+        "code": "second",
+        "name": "二等座",
+        "price": 862,
+        "layout": "3+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": true
+      },
+      {
+        "code": "first",
+        "name": "一等座",
+        "price": 1380,
+        "layout": "2+2",
+        "aisleSeats": [
+          "C",
+          "D"
+        ],
+        "nearToiletNote": "车厢两端有卫生间，选 1 排或最后一排最近",
+        "available": true
+      }
+    ],
+    "hasDiningCar": true,
+    "elderScore": 90,
+    "elderScoreReason": "上午发车，傍晚前到达"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "bj-west-north-exit-2",
+    "title": "北京西站·北2出站口",
+    "scene": "rail",
+    "stationId": "bj-west",
+    "legDirection": "outbound",
+    "signText": "北2出站口 / North Exit No.2",
+    "file": "bj-west-north-exit-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:North_2_Exit_of_Beijing_West_Railway_Station_(20150105123404).JPG",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "pkx-gates-baggage",
+    "title": "大兴机场·B35登机口",
+    "scene": "airport",
+    "stationId": "pkx",
+    "legDirection": "return",
+    "signText": "B35 登机口",
+    "file": "pkx-gates-baggage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Daxing_International_Airport_gate_B35_20230528.jpg",
+    "author": "颐园居",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "pkx-b1-departures-arrivals",
+    "title": "大兴机场·出发与到达",
+    "scene": "airport",
+    "stationId": "pkx",
+    "legDirection": "return",
+    "signText": "国际/港澳台出发请前往4F；国内出发可优先在本层办理乘机手续，已办理乘机手续可在本层过安检；国际/港澳台到达请前往1F；国内到达请前往2F",
+    "file": "pkx-b1-departures-arrivals.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Guidance_sign_at_PKX_B1_(20190926152449).jpg",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "palace-museum-meridian-signs",
+    "title": "故宫·午门前指示牌",
+    "scene": "attraction",
+    "attractionId": "bj-palace-museum",
+    "signText": "← 故宫检票处；→ 故宫售票处；↑ 劳动人民文化宫（太庙）；卫生间",
+    "file": "palace-museum-meridian-signs.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_044.jpg",
+    "author": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+]

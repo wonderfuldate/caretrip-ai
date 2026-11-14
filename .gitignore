@@ -1,0 +1,27 @@
+# 依赖与构建产物
+node_modules/
+dist/
+release/
+*.tsbuildinfo
+
+# 只忽略根目录的运行时数据；server/data 是随应用分发的演示数据和预置图片
+/data/
+
+# 语音识别模型（由下载脚本获取，体积大）
+models/
+
+# 本地配置与密钥：.env 只存在于本机和虚拟机，不提交
+.env
+.env.*
+!.env.example
+
+# 自签名证书
+certs/
+
+# 日志与系统文件
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

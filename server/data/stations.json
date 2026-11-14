@@ -1,0 +1,218 @@
+[
+  {
+    "id": "gz-south",
+    "kind": "rail",
+    "name": "广州南站",
+    "city": "广州",
+    "address": "广州广州南站地址",
+    "access": "地铁直达",
+    "entrance": "东、西进站口",
+    "security": "进门即安检",
+    "waitingArea": "3 楼候车大厅",
+    "gates": "按车次分配检票口，看大屏",
+    "priorityService": {
+      "name": "重点旅客服务台",
+      "location": "进站口右侧"
+    },
+    "elevators": "各进站口都有直梯",
+    "accessibleRoute": "东进站口有无障碍通道",
+    "toilets": "候车区两端各有卫生间",
+    "exit": "北出站口",
+    "pickupPoints": [
+      {
+        "kind": "rideHailing",
+        "name": "网约车上车点",
+        "location": "出站口右转 P2 停车场",
+        "walkMin": 5
+      }
+    ],
+    "stepHints": {
+      "leave": "{elderTitles}，{leaveTime} 出门去{stationName}，带好身份证。",
+      "enter": "从东进站口进站，刷身份证过闸机。",
+      "gate": "到 {gate} 检票口等，开始检票就刷身份证进去。",
+      "board": "找 {coach} 号车厢，座位是 {seat}。",
+      "arrive": "快到站了，收拾好随身东西。",
+      "exit": "跟着出站指示走，{pickupName} 在 {pickupPoint} 等你们。"
+    }
+  },
+  {
+    "id": "bj-west",
+    "kind": "rail",
+    "name": "北京西站",
+    "city": "北京",
+    "address": "北京北京西站地址",
+    "access": "地铁直达",
+    "entrance": "东、西进站口",
+    "security": "进门即安检",
+    "waitingArea": "3 楼候车大厅",
+    "gates": "按车次分配检票口，看大屏",
+    "priorityService": {
+      "name": "重点旅客服务台",
+      "location": "进站口右侧"
+    },
+    "elevators": "各进站口都有直梯",
+    "accessibleRoute": "东进站口有无障碍通道",
+    "toilets": "候车区两端各有卫生间",
+    "exit": "北出站口",
+    "pickupPoints": [
+      {
+        "kind": "rideHailing",
+        "name": "网约车上车点",
+        "location": "出站口右转 P2 停车场",
+        "walkMin": 5
+      }
+    ],
+    "stepHints": {
+      "leave": "{elderTitles}，{leaveTime} 出门去{stationName}，带好身份证。",
+      "enter": "从东进站口进站，刷身份证过闸机。",
+      "gate": "到 {gate} 检票口等，开始检票就刷身份证进去。",
+      "board": "找 {coach} 号车厢，座位是 {seat}。",
+      "arrive": "快到站了，收拾好随身东西。",
+      "exit": "跟着出站指示走，{pickupName} 在 {pickupPoint} 等你们。"
+    }
+  },
+  {
+    "id": "hz-east",
+    "kind": "rail",
+    "name": "杭州东站",
+    "city": "杭州",
+    "address": "杭州杭州东站地址",
+    "access": "地铁直达",
+    "entrance": "东、西进站口",
+    "security": "进门即安检",
+    "waitingArea": "3 楼候车大厅",
+    "gates": "按车次分配检票口，看大屏",
+    "priorityService": {
+      "name": "重点旅客服务台",
+      "location": "进站口右侧"
+    },
+    "elevators": "各进站口都有直梯",
+    "accessibleRoute": "东进站口有无障碍通道",
+    "toilets": "候车区两端各有卫生间",
+    "exit": "北出站口",
+    "pickupPoints": [
+      {
+        "kind": "rideHailing",
+        "name": "网约车上车点",
+        "location": "出站口右转 P2 停车场",
+        "walkMin": 5
+      }
+    ],
+    "stepHints": {
+      "leave": "{elderTitles}，{leaveTime} 出门去{stationName}，带好身份证。",
+      "enter": "从东进站口进站，刷身份证过闸机。",
+      "gate": "到 {gate} 检票口等，开始检票就刷身份证进去。",
+      "board": "找 {coach} 号车厢，座位是 {seat}。",
+      "arrive": "快到站了，收拾好随身东西。",
+      "exit": "跟着出站指示走，{pickupName} 在 {pickupPoint} 等你们。"
+    }
+  },
+  {
+    "id": "can",
+    "kind": "airport",
+    "name": "广州白云国际机场",
+    "city": "广州",
+    "address": "广州广州白云国际机场地址",
+    "access": "地铁直达",
+    "entrance": "出发层 F4",
+    "security": "进门即安检",
+    "waitingArea": "值机岛 A～H",
+    "gates": "登机口 A01～A20",
+    "priorityService": {
+      "name": "重点旅客服务台",
+      "location": "进站口右侧"
+    },
+    "elevators": "各进站口都有直梯",
+    "accessibleRoute": "东进站口有无障碍通道",
+    "toilets": "候车区两端各有卫生间",
+    "exit": "到达层 F1",
+    "pickupPoints": [
+      {
+        "kind": "rideHailing",
+        "name": "网约车上车点",
+        "location": "出站口右转 P2 停车场",
+        "walkMin": 5
+      }
+    ],
+    "stepHints": {
+      "leave": "{elderTitles}，{leaveTime} 出门去{stationName}。",
+      "checkin": "到 {terminal} 出发层办理值机和托运。",
+      "security": "过安检时把药和充电宝拿出来。",
+      "board": "到 {gate} 登机口等候登机。",
+      "land": "飞机落地了，等飞机停稳再起身。",
+      "exit": "跟着行李提取的指示走，拿好行李出来。"
+    }
+  },
+  {
+    "id": "pkx",
+    "kind": "airport",
+    "name": "北京大兴国际机场",
+    "city": "北京",
+    "address": "北京北京大兴国际机场地址",
+    "access": "地铁直达",
+    "entrance": "出发层 F4",
+    "security": "进门即安检",
+    "waitingArea": "值机岛 A～H",
+    "gates": "登机口 A01～A20",
+    "priorityService": {
+      "name": "重点旅客服务台",
+      "location": "进站口右侧"
+    },
+    "elevators": "各进站口都有直梯",
+    "accessibleRoute": "东进站口有无障碍通道",
+    "toilets": "候车区两端各有卫生间",
+    "exit": "到达层 F1",
+    "pickupPoints": [
+      {
+        "kind": "rideHailing",
+        "name": "网约车上车点",
+        "location": "出站口右转 P2 停车场",
+        "walkMin": 5
+      }
+    ],
+    "stepHints": {
+      "leave": "{elderTitles}，{leaveTime} 出门去{stationName}。",
+      "checkin": "到 {terminal} 出发层办理值机和托运。",
+      "security": "过安检时把药和充电宝拿出来。",
+      "board": "到 {gate} 登机口等候登机。",
+      "land": "飞机落地了，等飞机停稳再起身。",
+      "exit": "跟着行李提取的指示走，拿好行李出来。"
+    }
+  },
+  {
+    "id": "pek",
+    "kind": "airport",
+    "name": "北京首都国际机场",
+    "city": "北京",
+    "address": "北京北京首都国际机场地址",
+    "access": "地铁直达",
+    "entrance": "出发层 F4",
+    "security": "进门即安检",
+    "waitingArea": "值机岛 A～H",
+    "gates": "登机口 A01～A20",
+    "priorityService": {
+      "name": "重点旅客服务台",
+      "location": "进站口右侧"
+    },
+    "elevators": "各进站口都有直梯",
+    "accessibleRoute": "东进站口有无障碍通道",
+    "toilets": "候车区两端各有卫生间",
+    "exit": "到达层 F1",
+    "pickupPoints": [
+      {
+        "kind": "rideHailing",
+        "name": "网约车上车点",
+        "location": "出站口右转 P2 停车场",
+        "walkMin": 5
+      }
+    ],
+    "stepHints": {
+      "leave": "{elderTitles}，{leaveTime} 出门去{stationName}。",
+      "checkin": "到 {terminal} 出发层办理值机和托运。",
+      "security": "过安检时把药和充电宝拿出来。",
+      "board": "到 {gate} 登机口等候登机。",
+      "land": "飞机落地了，等飞机停稳再起身。",
+      "exit": "跟着行李提取的指示走，拿好行李出来。"
+    }
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "gz-south-trains",
+    "file": "gz-south-trains.jpg",
+    "title": "广州南站高铁列车",
+    "kind": "station",
+    "stationId": "gz-south",
+    "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_South_Station_with_trains.jpg",
+    "author": "Shihu7",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "palace-supreme-harmony",
+    "file": "palace-supreme-harmony.jpg",
+    "title": "故宫太和殿",
+    "kind": "attraction",
+    "attractionId": "bj-palace-museum",
+    "source": "https://commons.wikimedia.org/wiki/File:20200110_Hall_of_Supreme_Harmony_close_up-1.jpg",
+    "author": "Balon Greyjoy",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "badaling-great-wall",
+    "file": "badaling-great-wall.jpg",
+    "title": "八达岭长城",
+    "kind": "attraction",
+    "attractionId": "bj-badaling",
+    "source": "https://commons.wikimedia.org/wiki/File:Badaling_-_Great_Wall_of_China.jpg",
+    "author": "Marek Śliwecki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "mutianyu-great-wall",
+    "file": "mutianyu-great-wall.jpg",
+    "title": "慕田峪长城",
+    "kind": "attraction",
+    "attractionId": "bj-mutianyu",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_wall_of_china-mutianyu_2.jpg",
+    "author": "Rbramosjr",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Great_wall_of_china-mutianyu_2.jpg#Licensing"
+  },
+  {
+    "id": "summer-palace-kunming-lake",
+    "file": "summer-palace-kunming-lake.jpg",
+    "title": "颐和园昆明湖",
+    "kind": "attraction",
+    "attractionId": "bj-summer-palace",
+    "source": "https://commons.wikimedia.org/wiki/File:Summer_Palace_Lake_Kunming_(9864983585).jpg",
+    "author": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "temple-of-heaven",
+    "file": "temple-of-heaven.jpg",
+    "title": "天坛祈年殿",
+    "kind": "attraction",
+    "attractionId": "bj-temple-of-heaven",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Temple_of_Heaven_-_Flickr.jpg",
+    "author": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "tiananmen-gate",
+    "file": "tiananmen-gate.jpg",
+    "title": "天安门城楼",
+    "kind": "attraction",
+    "attractionId": "bj-tiananmen",
+    "source": "https://commons.wikimedia.org/wiki/File:Tiananmen_Tower_Gate,_Forbidden_City,_Beijing.jpg",
+    "author": "Steven Kevil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "pkx-terminal",
+    "file": "pkx-terminal.jpg",
+    "title": "北京大兴国际机场航站楼",
+    "kind": "station",
+    "stationId": "pkx",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Daxing_Airport_Terminal_exit.jpg",
+    "author": "颐园居",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "bj-west-north-exit-2",
+    "file": "bj-west-north-exit-2.jpg",
+    "title": "北京西站北2出站口",
+    "kind": "station",
+    "stationId": "bj-west",
+    "source": "https://commons.wikimedia.org/wiki/File:North_2_Exit_of_Beijing_West_Railway_Station_(20150105123404).JPG",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+]

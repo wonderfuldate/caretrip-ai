@@ -1,0 +1,245 @@
+[
+  {
+    "id": "bj-palace-museum",
+    "name": "故宫博物院",
+    "city": "北京",
+    "area": "东城区·天安门",
+    "description": "明清两代的皇宫",
+    "ticket": {
+      "fullPrice": 60,
+      "seasons": [
+        {
+          "label": "旺季",
+          "months": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "fullPrice": 60
+        },
+        {
+          "label": "淡季",
+          "months": [
+            11,
+            12,
+            1,
+            2,
+            3
+          ],
+          "fullPrice": 40
+        }
+      ],
+      "senior": [
+        {
+          "minAge": 60,
+          "discount": "half",
+          "note": "60 周岁以上半价"
+        }
+      ]
+    },
+    "reservation": {
+      "required": true,
+      "channel": "故宫博物院官网实名预约",
+      "aheadDays": 7
+    },
+    "openHours": [
+      {
+        "label": "旺季",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "open": "08:30",
+        "close": "17:00",
+        "lastEntry": "16:00"
+      },
+      {
+        "label": "淡季",
+        "months": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "open": "08:30",
+        "close": "16:30",
+        "lastEntry": "15:30"
+      }
+    ],
+    "closedWeekdays": [
+      1
+    ],
+    "closedNote": "法定节假日除外",
+    "entryMethod": "刷身份证入园",
+    "entrance": "午门进，神武门出",
+    "suggestedMin": 180,
+    "walkLevel": "mid",
+    "stairs": "中轴线有少量台阶，有坡道",
+    "accessibleRoute": "东侧无障碍路线",
+    "toilets": "沿线多处",
+    "restPoints": "御花园有座椅",
+    "transport": [
+      {
+        "fromAreaId": "bj-qianmen",
+        "mode": "打车",
+        "minutes": 15,
+        "cost": 20
+      }
+    ],
+    "elderScore": 85,
+    "elderScoreReason": "平路多，但面积大"
+  },
+  {
+    "id": "bj-tiananmen",
+    "name": "天安门广场",
+    "city": "北京",
+    "area": "东城区·天安门",
+    "description": "看升旗、降旗",
+    "ticket": {
+      "fullPrice": 0
+    },
+    "reservation": {
+      "required": true,
+      "channel": "天安门广场预约小程序"
+    },
+    "openHours": [
+      {
+        "open": "05:00",
+        "close": "22:00"
+      }
+    ],
+    "entryMethod": "刷身份证过安检",
+    "entrance": "东南入口",
+    "suggestedMin": 60,
+    "walkLevel": "low",
+    "stairs": "没有台阶",
+    "accessibleRoute": "全程平路",
+    "toilets": "广场东西两侧",
+    "restPoints": "广场周边",
+    "specialEvents": [
+      {
+        "name": "降旗仪式",
+        "description": "日落时在国旗杆下降旗",
+        "schedule": [
+          {
+            "date": "2026-10-28",
+            "time": "17:22"
+          },
+          {
+            "months": [
+              10
+            ],
+            "time": "17:30"
+          },
+          {
+            "months": [
+              11
+            ],
+            "time": "17:00"
+          }
+        ]
+      }
+    ],
+    "elderScore": 85,
+    "elderScoreReason": "全是平路"
+  },
+  {
+    "id": "bj-badaling",
+    "name": "八达岭长城",
+    "city": "北京",
+    "area": "延庆区",
+    "description": "不到长城非好汉",
+    "ticket": {
+      "fullPrice": 40,
+      "senior": [
+        {
+          "minAge": 60,
+          "discount": "half",
+          "note": "60 周岁以上半价"
+        },
+        {
+          "minAge": 65,
+          "discount": "free",
+          "note": "65 周岁以上免票"
+        }
+      ]
+    },
+    "reservation": {
+      "required": true,
+      "channel": "八达岭长城官网"
+    },
+    "openHours": [
+      {
+        "open": "07:30",
+        "close": "17:00"
+      }
+    ],
+    "entryMethod": "刷身份证",
+    "entrance": "北门",
+    "suggestedMin": 240,
+    "walkLevel": "high",
+    "stairs": "台阶多",
+    "mobilityAids": [
+      {
+        "type": "cableCar",
+        "name": "八达岭北索道",
+        "price": 140,
+        "priceNote": "往返",
+        "note": "坐缆车上下"
+      }
+    ],
+    "accessibleRoute": "坐缆车到北四楼",
+    "toilets": "缆车站附近",
+    "restPoints": "缆车站",
+    "elderScore": 70,
+    "elderScoreReason": "台阶多，坐缆车可以减轻"
+  },
+  {
+    "id": "hz-westlake",
+    "name": "西湖",
+    "city": "杭州",
+    "area": "西湖区",
+    "description": "湖边散步",
+    "ticket": {
+      "fullPrice": 0
+    },
+    "reservation": {
+      "required": false,
+      "channel": "无需预约"
+    },
+    "openHours": [
+      {
+        "open": "00:00",
+        "close": "23:59"
+      }
+    ],
+    "entryMethod": "免费开放",
+    "entrance": "湖滨",
+    "suggestedMin": 180,
+    "walkLevel": "low",
+    "stairs": "没有台阶",
+    "accessibleRoute": "环湖平路",
+    "toilets": "沿湖多处",
+    "restPoints": "长椅很多",
+    "transport": [
+      {
+        "fromAreaId": "hz-westlake",
+        "mode": "步行",
+        "minutes": 10,
+        "cost": 0
+      }
+    ],
+    "elderScore": 95,
+    "elderScoreReason": "平路、风景好"
+  }
+]

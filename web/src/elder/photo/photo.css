@@ -1,0 +1,17 @@
+/* A + green · H5 拍照问路：绿色入口、轻量图片预览与大字回答。 */
+.e-btn.e-photo-btn { min-height: 80px; padding: 12px; background: var(--e-green-light); color: var(--e-green); font-size: 26px; line-height: 1.3; }
+.e-btn.e-photo-btn:active { background: #d2e7d9; }
+.e-photo-layer { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; background: var(--e-bg); color: var(--e-text); }
+.e-photo-layer > .e-screen { min-height: 0; gap: 16px; padding: max(20px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom)); }
+.e-photo-layer .e-screen-body { min-height: 0; overflow-y: auto; justify-content: flex-start; }
+.e-photo-body { display: flex; flex-direction: column; gap: 20px; margin: auto 0; }
+.e-photo-body > * { flex-shrink: 0; }
+.e-photo-thumb { display: block; width: auto; max-width: 100%; max-height: 160px; margin: 0 auto; border: 1px solid var(--e-border); border-radius: 20px; object-fit: contain; }
+.e-photo-say { margin: 0; font-size: 30px; font-weight: 650; line-height: 1.45; overflow-wrap: anywhere; }
+.e-photo-center { text-align: center; }
+.e-photo-mandarin { margin: 0; padding: 16px; border-radius: 18px; background: var(--e-green-light); font-size: 24px; line-height: 1.45; color: var(--e-green); overflow-wrap: anywhere; }
+.e-photo-icon { flex: none; width: 80px; height: 80px; margin: 0 auto; color: var(--e-primary); }
+.e-photo-spin { animation: e-photo-spin 1.2s linear infinite; }
+@keyframes e-photo-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .e-photo-spin { animation: none; } }
+@media (max-height: 700px) { .e-btn.e-photo-btn { min-height: 72px; } .e-photo-thumb { max-height: 110px; } .e-photo-body { gap: 16px; } }

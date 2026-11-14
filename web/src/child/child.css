@@ -1,0 +1,794 @@
+/* finesse · register=h5 · morph=A-app-shell · palette=lilac-amber-green · layout=gift-cards · motion=press-feedback · SOUL=7 SPECTACLE=2 DENSITY=5 */
+/* 子女端公共样式；套餐页的局部视觉见 pages/package.css，配色变量见 common/global.css。 */
+
+/* ---------- 骨架：顶部导航、内容区、底部 Tab ---------- */
+.cx-app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  --cx-tabbar-height: calc(70px + env(safe-area-inset-bottom, 0px));
+  padding-bottom: var(--cx-tabbar-height);
+  background: var(--c-bg);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--c-text);
+}
+
+.cx-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* min-height 只算标题这一行，状态栏留白（padding-top）另加 */
+  box-sizing: content-box;
+  min-height: 48px;
+  padding: env(safe-area-inset-top, 0) 52px 0;
+  background: var(--c-card);
+  border-bottom: 1px solid var(--c-border);
+}
+
+/* 电脑上的手机画框：顶部留出状态栏的高度，避开画框圆角 */
+@media (min-width: 501px) {
+  .cx-nav {
+    padding-top: 26px;
+  }
+}
+
+.cx-nav-title {
+  font-size: 17px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cx-nav-back {
+  position: absolute;
+  left: 4px;
+  bottom: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  color: var(--c-text);
+}
+
+.cx-nav-back:active {
+  background: var(--c-bg);
+}
+
+.cx-nav-back svg {
+  width: 22px;
+  height: 22px;
+}
+
+.cx-banner {
+  padding: 6px 12px;
+  font-size: 13px;
+  color: #a35200;
+  background: #fff7e8;
+  text-align: center;
+}
+
+.cx-main {
+  flex: 1;
+  padding: 12px 12px 24px;
+}
+
+.cx-tabbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  background: var(--c-card);
+  border-top: 1px solid var(--c-border);
+  min-height: var(--cx-tabbar-height);
+  padding: 6px 12px calc(6px + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -5px 20px rgba(58, 41, 76, 0.035);
+}
+
+.cx-tab {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 56px;
+  font-size: 12px;
+  color: var(--c-text-3);
+  position: relative;
+  isolation: isolate;
+  border-radius: 14px;
+}
+
+.cx-tab svg {
+  width: 22px;
+  height: 22px;
+}
+
+.cx-tab[aria-current='page'] {
+  color: var(--c-primary-dark);
+  font-weight: 600;
+}
+
+.cx-tab[aria-current='page']::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 3px;
+  width: 52px;
+  height: 30px;
+  border-radius: 11px;
+  background: var(--c-primary-light);
+}
+
+.cx-tab:active { background: var(--c-primary-light); }
+
+/* 固定分类栏为填写和对话底部操作栏预留空间。 */
+.cx-app .pl-inputbar,
+.cx-app .cx-submitbar { bottom: var(--cx-tabbar-height); }
+.cx-app[data-view='trip'] .cx-main { display: flex; flex-direction: column; }
+
+.cx-empty-section {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 20px;
+  text-align: center;
+  gap: 16px;
+}
+.cx-empty-art { display: grid; place-items: center; width: 80px; height: 80px; background: var(--c-primary-light); color: var(--c-primary-dark); border-radius: 25px; margin-bottom: 7px; }
+.cx-empty-art .cx-shop-icon { width: 37px; height: 37px; }
+.cx-empty-section h2 { color: var(--c-text); font-size: 22px; font-weight: 650; line-height: 1.5; }
+.cx-empty-section p { color: var(--c-text-2); font-size: 14px; line-height: 1.9; }
+.cx-empty-section .cx-btn { gap: 10px; margin-top: 12px; width: auto; min-width: 174px; }
+.cx-empty-section .cx-btn .cx-shop-icon { width: 20px; height: 20px; }
+
+/* ---------- 通用：卡片、按钮、标签 ---------- */
+.cx-card {
+  background: var(--c-card);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-card);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.cx-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.cx-card-sub {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--c-text-3);
+}
+
+.cx-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 22px;
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.cx-btn:active:not(:disabled) {
+  background: var(--c-primary-dark);
+}
+
+.cx-btn:disabled {
+  opacity: 0.55;
+}
+
+.cx-btn-sm {
+  width: auto;
+  min-height: 36px;
+  padding: 0 18px;
+  border-radius: 18px;
+  font-size: 14px;
+  /* 小按钮的文字不折行（360px 宽时“选择孝心旅行”曾折成两行），挤不下时让旁边的文字折行 */
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cx-btn-ghost {
+  background: var(--c-card);
+  color: var(--c-primary-dark);
+  border: 1px solid var(--c-primary);
+}
+
+.cx-btn-ghost:active:not(:disabled) {
+  background: var(--c-primary-light);
+}
+
+.cx-link {
+  color: var(--c-primary-dark);
+  font-size: 14px;
+  min-height: 32px;
+  padding: 0 2px;
+}
+
+.cx-link:disabled {
+  color: var(--c-text-3);
+}
+
+.cx-chip {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 10px;
+  background: var(--c-primary-light);
+  color: var(--c-primary-dark);
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.cx-chip-gray {
+  background: #f2f3f5;
+  color: var(--c-text-2);
+}
+
+.cx-muted {
+  color: var(--c-text-3);
+  font-size: 13px;
+}
+
+.cx-demo-note {
+  color: var(--c-text-3);
+  font-size: 12px;
+}
+
+.cx-error-text {
+  color: var(--c-danger);
+  font-size: 13px;
+}
+
+.cx-center {
+  text-align: center;
+  padding: 48px 16px;
+  color: var(--c-text-2);
+}
+
+.cx-center .cx-btn {
+  margin-top: 16px;
+  width: auto;
+}
+
+/* ---------- 套餐页 ---------- */
+.cx-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 18px 16px 20px;
+  margin-bottom: 12px;
+  border-radius: var(--radius-l);
+  color: #fff;
+  background: linear-gradient(135deg, #00c07f 0%, #00a36c 60%, #008f5d 100%);
+}
+
+.cx-hero h2 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.cx-hero p {
+  margin-top: 4px;
+  font-size: 14px;
+  opacity: 0.92;
+}
+
+.cx-hero::after {
+  content: '';
+  position: absolute;
+  right: -30px;
+  top: -30px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.cx-pkg {
+  border: 1.5px solid transparent;
+}
+
+.cx-pkg.is-current {
+  border-color: var(--c-primary);
+}
+
+.cx-pkg-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cx-pkg-name {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.cx-pkg-tagline {
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--c-text-2);
+}
+
+.cx-pkg-section {
+  margin-top: 10px;
+}
+
+.cx-pkg-label {
+  font-size: 13px;
+  color: var(--c-text-3);
+  margin-bottom: 4px;
+}
+
+.cx-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cx-checklist li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 14px;
+  color: var(--c-text-2);
+  line-height: 1.6;
+}
+
+.cx-checklist li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.5em;
+  width: 8px;
+  height: 5px;
+  border-left: 2px solid var(--c-primary);
+  border-bottom: 2px solid var(--c-primary);
+  transform: rotate(-45deg);
+}
+
+.cx-checklist.is-plus li::before {
+  width: 8px;
+  height: 8px;
+  top: 0.45em;
+  border: none;
+  transform: none;
+  background:
+    linear-gradient(var(--c-text-3), var(--c-text-3)) center / 8px 2px no-repeat,
+    linear-gradient(var(--c-text-3), var(--c-text-3)) center / 2px 8px no-repeat;
+}
+
+.cx-pkg-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f2f3f5;
+}
+
+/* 价格区占剩余宽度，说明文字在这里折行；按钮保持一行 */
+.cx-pkg-price {
+  flex: 1;
+  min-width: 0;
+}
+
+.cx-pkg-foot .cx-btn {
+  padding: 0 16px;
+}
+
+.cx-price {
+  color: var(--c-price);
+  font-family: var(--font-num);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+.cx-price small {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cx-price-unit {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--c-text-2);
+  margin-left: 2px;
+}
+
+.cx-cap-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.cx-cap {
+  padding: 10px;
+  border-radius: 8px;
+  background: #f7f8fa;
+}
+
+.cx-cap-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cx-cap-no {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  background: var(--c-primary);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cx-cap-desc {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--c-text-3);
+  line-height: 1.5;
+}
+
+/* ---------- 填写页 ---------- */
+.cx-form-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: var(--radius-m);
+  background: var(--c-primary-light);
+  font-size: 14px;
+}
+
+.cx-form-top strong {
+  color: var(--c-primary-dark);
+}
+
+.cx-form-top-actions {
+  display: flex;
+  flex: none;
+  gap: 10px;
+}
+
+.cx-row {
+  border-bottom: 1px solid #f2f3f5;
+}
+
+.cx-row:last-child {
+  border-bottom: none;
+}
+
+.cx-row-main {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  gap: 8px;
+}
+
+.cx-row-label {
+  flex: none;
+  width: 96px;
+  font-size: 15px;
+  color: var(--c-text);
+}
+
+.cx-req {
+  color: var(--c-danger);
+  margin-left: 2px;
+}
+
+.cx-row-control {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cx-input,
+.cx-select {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: var(--c-text);
+}
+
+.cx-input::placeholder,
+.cx-textarea::placeholder {
+  color: #b5bac2;
+}
+
+.cx-input:focus-visible,
+.cx-select:focus-visible,
+.cx-textarea:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 0;
+  border-radius: 4px;
+}
+
+.cx-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 18px;
+  background: transparent
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2386909c' stroke-width='1.5'/%3E%3C/svg%3E")
+    right 2px center / 10px 6px no-repeat;
+}
+
+.cx-select.is-empty {
+  color: #b5bac2;
+}
+
+.cx-select option {
+  color: var(--c-text);
+}
+
+.cx-suffix {
+  flex: none;
+  color: var(--c-text-3);
+  font-size: 14px;
+}
+
+.cx-row-hint {
+  padding: 0 0 8px 104px;
+  margin-top: -4px;
+  font-size: 12px;
+  color: var(--c-text-3);
+}
+
+.cx-field-error {
+  padding: 0 0 8px 104px;
+  margin-top: -4px;
+  font-size: 12px;
+  color: var(--c-danger);
+}
+
+.cx-row.is-invalid .cx-row-label {
+  color: var(--c-danger);
+}
+
+.cx-row-stack .cx-row-main {
+  align-items: flex-start;
+  padding-top: 12px;
+}
+
+.cx-textarea {
+  width: 100%;
+  min-height: 72px;
+  padding: 8px 10px;
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  background: #fafbfc;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.cx-counter {
+  text-align: right;
+  font-size: 12px;
+  color: var(--c-text-3);
+  padding-bottom: 6px;
+}
+
+/* 单选按钮组（接站方式、紧急联系人） */
+.cx-seg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.cx-seg-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 14px;
+  border: 1px solid var(--c-border);
+  border-radius: 17px;
+  font-size: 14px;
+  color: var(--c-text-2);
+  cursor: pointer;
+}
+
+.cx-seg-item input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+}
+
+.cx-seg-item.is-on {
+  border-color: var(--c-primary);
+  background: var(--c-primary-light);
+  color: var(--c-primary-dark);
+  font-weight: 600;
+}
+
+.cx-seg-item:focus-within {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 1px;
+}
+
+/* 出行长辈 */
+.cx-elder {
+  min-width: 0;
+  padding: 4px 12px 2px;
+  margin: 8px 0 0;
+  border: 1px solid var(--c-border);
+  border-radius: 10px;
+}
+
+.cx-elder-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 40px;
+  border-bottom: 1px solid #f2f3f5;
+}
+
+.cx-elder-name {
+  font-weight: 600;
+}
+
+.cx-elder-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.cx-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  color: var(--c-text-2);
+  cursor: pointer;
+}
+
+.cx-primary input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--c-primary);
+}
+
+.cx-remove {
+  color: var(--c-text-3);
+  font-size: 13px;
+  min-height: 32px;
+}
+
+.cx-add {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 10px;
+  border: 1px dashed var(--c-primary);
+  border-radius: 10px;
+  color: var(--c-primary-dark);
+  font-size: 14px;
+}
+
+.cx-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.cx-group-error {
+  margin: 4px 0;
+}
+
+/* 底部提交栏 */
+.cx-submitbar {
+  position: sticky;
+  bottom: 0;
+  z-index: 15;
+  margin: 0 -12px -24px;
+  padding: 10px 16px 12px;
+  background: var(--c-card);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.cx-submitbar .cx-error-text {
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+/* ---------- 占位页（9.2～9.4 替换） ---------- */
+.cx-kv {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  padding: 4px 0;
+}
+
+.cx-kv span:first-child {
+  color: var(--c-text-3);
+  flex: none;
+}
+
+.cx-chat-line {
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f2f3f5;
+}
+
+.cx-chat-line:last-child {
+  border-bottom: none;
+}
+
+.cx-chat-role {
+  color: var(--c-text-3);
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.cx-progress li {
+  font-size: 14px;
+  color: var(--c-text-2);
+}
+
+.cx-spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: -2px;
+  border: 2px solid var(--c-primary-light);
+  border-top-color: var(--c-primary);
+  border-radius: 50%;
+  animation: cx-spin 0.8s linear infinite;
+}
+
+@keyframes cx-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) { .cx-spinner { animation: none; } }

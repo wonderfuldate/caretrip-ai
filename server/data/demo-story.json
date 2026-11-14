@@ -1,0 +1,52 @@
+{
+  "title": "结婚 40 周年·爸妈的北京之旅",
+  "request": {
+    "childTitle": "女儿",
+    "packageType": "gift",
+    "elders": [
+      {
+        "id": "mom",
+        "title": "妈妈",
+        "name": "陈秀英",
+        "age": 66,
+        "phone": "13800000001",
+        "dialect": "yue",
+        "isPrimary": true
+      },
+      {
+        "id": "dad",
+        "title": "爸爸",
+        "name": "林国强",
+        "age": 70,
+        "phone": "13800000002",
+        "dialect": "yue",
+        "isPrimary": false
+      }
+    ],
+    "origin": "广州",
+    "destination": "北京",
+    "aiRecommend": false,
+    "departDate": "2026-10-28",
+    "returnDate": "2026-11-01",
+    "budget": 8000,
+    "pickup": {
+      "type": "car"
+    },
+    "emergencyContact": {
+      "name": "林小姐",
+      "phone": "13800000003"
+    },
+    "note": "结婚 40 周年"
+  },
+  "demoStartAt": "2026-10-26T20:00:00+08:00",
+  "childLines": [
+    "爸爸一直想看天安门升国旗"
+  ],
+  "careAnswers": [
+    {
+      "elderId": "mom",
+      "dimension": "mobility",
+      "text": "膝盖不好，爬不了台阶"
+    }
+  ]
+}

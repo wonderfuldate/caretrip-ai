@@ -1,0 +1,99 @@
+[
+  {
+    "id": "CZ3110",
+    "airline": "中国南方航空",
+    "airlineCode": "CZ",
+    "aircraft": "空客 A330",
+    "fromAirportId": "pkx",
+    "fromTerminal": "T2",
+    "toAirportId": "can",
+    "toTerminal": "T2",
+    "departTime": "13:00",
+    "arriveTime": "16:20",
+    "durationMin": 200,
+    "cabins": [
+      {
+        "code": "economy",
+        "name": "经济舱",
+        "price": 1300,
+        "baggage": {
+          "checkedKg": 20,
+          "carryOnKg": 5
+        },
+        "available": true
+      },
+      {
+        "code": "business",
+        "name": "公务舱",
+        "price": 4200,
+        "baggage": {
+          "checkedKg": 30,
+          "carryOnKg": 5
+        },
+        "available": true
+      }
+    ],
+    "jetBridge": true,
+    "onTimeRate": 90,
+    "elderScore": 85,
+    "elderScoreReason": "午后起飞，靠廊桥"
+  },
+  {
+    "id": "CA1351",
+    "airline": "中国国际航空",
+    "airlineCode": "CA",
+    "aircraft": "空客 A330",
+    "fromAirportId": "pek",
+    "fromTerminal": "T3",
+    "toAirportId": "can",
+    "toTerminal": "T2",
+    "departTime": "14:00",
+    "arriveTime": "17:25",
+    "durationMin": 205,
+    "cabins": [
+      {
+        "code": "economy",
+        "name": "经济舱",
+        "price": 1200,
+        "baggage": {
+          "checkedKg": 20,
+          "carryOnKg": 5
+        },
+        "available": true
+      }
+    ],
+    "jetBridge": true,
+    "onTimeRate": 90,
+    "elderScore": 80,
+    "elderScoreReason": "午后起飞，靠廊桥"
+  },
+  {
+    "id": "CZ3100",
+    "airline": "中国南方航空",
+    "airlineCode": "CZ",
+    "aircraft": "空客 A330",
+    "fromAirportId": "pkx",
+    "fromTerminal": "T2",
+    "toAirportId": "can",
+    "toTerminal": "T2",
+    "departTime": "08:00",
+    "arriveTime": "11:15",
+    "durationMin": 195,
+    "cabins": [
+      {
+        "code": "economy",
+        "name": "经济舱",
+        "price": 1300,
+        "baggage": {
+          "checkedKg": 20,
+          "carryOnKg": 5
+        },
+        "available": true
+      }
+    ],
+    "jetBridge": true,
+    "onTimeRate": 90,
+    "elderScore": 85,
+    "elderScoreReason": "午后起飞，靠廊桥"
+  }
+]

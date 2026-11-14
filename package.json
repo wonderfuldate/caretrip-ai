@@ -1,0 +1,48 @@
+{
+  "name": "xiaoxing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "孝行：为长辈出行安排与陪伴的 AI 演示（子女端 /child、长辈端 /elder）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "npm run check:assets && concurrently -k -n server,web -c blue,green \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "build": "npm run check:assets && vite build && node scripts/build-server.mjs",
+    "check:assets": "node scripts/check-demo-assets.mjs",
+    "build:web": "vite build",
+    "build:server": "node scripts/build-server.mjs",
+    "start": "node dist/server/index.mjs",
+    "test": "vitest --run",
+    "typecheck": "tsc --noEmit",
+    "models": "node scripts/download-models.mjs",
+    "smoke": "tsx scripts/smoke.ts",
+    "smoke:dist": "node dist/server/smoke.mjs",
+    "release": "node scripts/release.mjs"
+  },
+  "dependencies": {
+    "selfsigned": "5.5.0",
+    "sherpa-onnx-node": "2.0.0",
+    "ws": "8.22.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@types/ws": "8.18.2",
+    "@vitejs/plugin-react": "5.2.0",
+    "concurrently": "9.2.5",
+    "esbuild": "0.25.12",
+    "fast-check": "4.10.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vitest": "3.2.7"
+  }
+}

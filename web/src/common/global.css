@@ -1,0 +1,230 @@
+/* finesse · register=h5 · morph=A-app-shell · A=warm-purple-sage · B=readable-sans · C=phone-shell · D=press-feedback · E=companion */
+/* 孝行前端的全局样式：重置、系统中文字体、两端的配色变量和手机画框。不引入 UI 库。 */
+
+/* ---------- 重置 ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--c-text);
+  background: var(--c-bg);
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+/* 只给读屏软件看的文字 */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- 变量 ---------- */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'PingFang HK', 'Hiragino Sans GB', 'Microsoft YaHei',
+    'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-num: 'DIN Alternate', 'Roboto', 'Helvetica Neue', Arial, var(--font-sans);
+
+  --frame-w: 375px;
+  --frame-h: 812px;
+  --stage-bg: #eeebf1;
+
+  /* 暖光陪伴：紫色主操作、绿色安心状态、杏黄装饰。 */
+  --c-primary: #6843ac;
+  --c-primary-dark: #51317f;
+  --c-primary-light: #eee7f9;
+  --c-on-primary: #ffffff;
+  --c-price: #a64a26;
+  --c-text: #30273f;
+  --c-text-2: #62576e;
+  --c-text-3: #786d83;
+  --c-border: #e5dfea;
+  --c-bg: #faf8fc;
+  --c-card: #fffefd;
+  --c-success: #24634f;
+  --c-green: #24634f;
+  --c-green-light: #e6f2e9;
+  --c-yellow: #f8d778;
+  --c-warning: #96521f;
+  --c-danger: #a63245;
+  --c-focus: #6843ac;
+
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --radius-l: 16px;
+  --shadow-card: 0 5px 22px rgba(65, 43, 85, 0.045);
+}
+
+/* 长辈端：浅色背景、深色大字，文字与背景对比度不低于 7:1（需求 26.1～26.3） */
+.theme-elder {
+  --e-bg: #fbf9f5;
+  --e-card: #fefdfa;
+  --e-text: #28233d;
+  --e-text-2: #514a60;
+  /* 主按钮白字与深紫对比度 8.83:1。 */
+  --e-primary: #51407d;
+  --e-primary-light: #eee7f8;
+  --e-green: #245843;
+  --e-green-light: #e6f2e9;
+  --e-yellow: #f8d778;
+  --e-on-primary: #ffffff;
+  /* 求助等需要醒目的按钮：白字在深红上，对比度约 7.7:1 */
+  --e-alert: #a8071a;
+  --e-on-alert: #ffffff;
+  /* 关键信息强调色（深琥珀），在浅色背景上对比度约 8:1 */
+  --e-accent: #7a3e00;
+  --e-border: #ded9e5;
+  --e-font: 24px;
+  --e-font-key: 32px;
+  --e-touch: 64px;
+  --e-gap: 12px;
+
+  --c-text: var(--e-text);
+  --c-bg: var(--e-bg);
+  --c-focus: var(--e-primary);
+  font-size: var(--e-font);
+  line-height: 1.45;
+}
+
+/* ---------- 手机画框（PhoneFrame） ---------- */
+.pf-stage {
+  min-height: 100%;
+  height: 100%;
+}
+
+.pf-device {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--c-bg);
+  color: var(--c-text);
+  /* 让 position: fixed 的子元素以画框为准定位 */
+  transform: translateZ(0);
+}
+
+.pf-screen {
+  position: relative;
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 电脑浏览器（窗口宽度超过 500px）：375×812 画框居中，便于两个页面并排录屏（需求 19.3） */
+@media (min-width: 501px) {
+  body {
+    background: var(--stage-bg);
+  }
+
+  .pf-stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    height: auto;
+    padding: 24px;
+    background: var(--stage-bg);
+  }
+
+  .pf-device {
+    flex: none;
+    width: var(--frame-w);
+    height: var(--frame-h);
+    border-radius: 32px;
+    box-shadow:
+      0 0 0 1px #d5cedd,
+      0 18px 60px rgba(58, 41, 76, 0.13);
+  }
+}

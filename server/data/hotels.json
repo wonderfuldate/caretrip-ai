@@ -1,0 +1,159 @@
+[
+  {
+    "id": "bj-hotel-a",
+    "name": "bj-hotel-a 酒店",
+    "brand": "亚朵",
+    "grade": "高档型",
+    "city": "北京",
+    "areaId": "bj-qianmen",
+    "address": "北京某街 1 号",
+    "metro": {
+      "line": "地铁 2 号线",
+      "station": "前门站",
+      "walkMin": 5
+    },
+    "elderTags": [
+      "elevator",
+      "grabBars",
+      "noBathtub",
+      "nearMetro"
+    ],
+    "rating": 4.7,
+    "roomTypes": [
+      {
+        "id": "std",
+        "name": "std 房",
+        "bed": "两张 1.35 米床",
+        "areaSqm": 30,
+        "price": 680,
+        "elderFriendly": true,
+        "breakfastIncluded": true
+      },
+      {
+        "id": "elder",
+        "name": "elder 房",
+        "bed": "两张 1.35 米床",
+        "areaSqm": 30,
+        "price": 760,
+        "elderFriendly": true,
+        "breakfastIncluded": true
+      }
+    ],
+    "elderScore": 90,
+    "elderScoreReason": "有电梯，浴室有扶手",
+    "transfers": [
+      {
+        "toStationId": "bj-west",
+        "mode": "打车",
+        "minutes": 25,
+        "cost": 35
+      }
+    ]
+  },
+  {
+    "id": "bj-hotel-b",
+    "name": "bj-hotel-b 酒店",
+    "brand": "亚朵",
+    "grade": "高档型",
+    "city": "北京",
+    "areaId": "bj-xizhimen",
+    "address": "北京某街 1 号",
+    "metro": {
+      "line": "地铁 2 号线",
+      "station": "前门站",
+      "walkMin": 5
+    },
+    "elderTags": [
+      "elevator",
+      "nearStation",
+      "grabBars"
+    ],
+    "rating": 4.7,
+    "roomTypes": [
+      {
+        "id": "twin",
+        "name": "twin 房",
+        "bed": "两张 1.35 米床",
+        "areaSqm": 30,
+        "price": 550,
+        "elderFriendly": true,
+        "breakfastIncluded": true
+      }
+    ],
+    "elderScore": 90,
+    "elderScoreReason": "有电梯，浴室有扶手"
+  },
+  {
+    "id": "bj-hotel-c",
+    "name": "bj-hotel-c 酒店",
+    "brand": "亚朵",
+    "grade": "高档型",
+    "city": "北京",
+    "areaId": "bj-qianmen",
+    "address": "北京某街 1 号",
+    "metro": {
+      "line": "地铁 2 号线",
+      "station": "前门站",
+      "walkMin": 5
+    },
+    "elderTags": [
+      "elevator"
+    ],
+    "rating": 4.7,
+    "roomTypes": [
+      {
+        "id": "std",
+        "name": "std 房",
+        "bed": "两张 1.35 米床",
+        "areaSqm": 30,
+        "price": 400,
+        "elderFriendly": true,
+        "breakfastIncluded": true
+      },
+      {
+        "id": "cheap",
+        "name": "cheap 房",
+        "bed": "两张 1.35 米床",
+        "areaSqm": 30,
+        "price": 300,
+        "elderFriendly": true,
+        "breakfastIncluded": true,
+        "available": false
+      }
+    ],
+    "elderScore": 60,
+    "elderScoreReason": "有电梯，浴室有扶手"
+  },
+  {
+    "id": "hz-hotel-a",
+    "name": "hz-hotel-a 酒店",
+    "brand": "亚朵",
+    "grade": "高档型",
+    "city": "杭州",
+    "areaId": "hz-westlake",
+    "address": "杭州某街 1 号",
+    "metro": {
+      "line": "地铁 2 号线",
+      "station": "前门站",
+      "walkMin": 5
+    },
+    "elderTags": [
+      "elevator",
+      "quiet"
+    ],
+    "rating": 4.7,
+    "roomTypes": [
+      {
+        "id": "lake",
+        "name": "lake 房",
+        "bed": "两张 1.35 米床",
+        "areaSqm": 30,
+        "price": 900,
+        "elderFriendly": true,
+        "breakfastIncluded": true
+      }
+    ],
+    "elderScore": 85,
+    "elderScoreReason": "有电梯，浴室有扶手"
+  }
+]
