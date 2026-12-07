@@ -148,8 +148,7 @@ npm run models   # 下载本地语音识别模型，首次使用时执行
 npm run dev      # 同时启动前端与服务端
 ```
 
-- 子女端：<http://localhost:5173/child>
-- 长辈端：<http://localhost:5173/elder>
+
 
 ### 构建运行
 
@@ -158,7 +157,7 @@ npm run build
 npm start
 ```
 
-构建后访问 <http://localhost:8080/child> 和 <http://localhost:8080/elder>。远程使用麦克风需要 HTTPS；服务默认提供 `8443` 端口，也可配置自己的证书。
+本地构建后访问 <http://localhost:8080/child> 和 <http://localhost:8080/elder>。远程使用麦克风需要 HTTPS；服务默认提供 `8443` 端口，也可配置自己的证书。
 
 ### 打包发布
 
